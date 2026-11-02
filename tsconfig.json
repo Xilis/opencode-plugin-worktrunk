@@ -1,0 +1,8 @@
+{
+  "extends": "@tsconfig/bun/tsconfig.json",
+  "compilerOptions": {
+    "types": ["bun"],
+    "noUnusedLocals": true
+  },
+  "include": ["index.ts", "strategy.ts", "test/**/*.ts"]
+}

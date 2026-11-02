@@ -1,0 +1,24 @@
+{
+  "name": "opencode-plugin-worktrunk",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "bun@1.4.4",
+  "description": "Worktrunk worktree strategy for OpenCode V2",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": "./index.ts",
+  "files": ["index.ts", "strategy.ts"],
+  "keywords": ["opencode", "plugin", "worktrunk", "worktree"],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.1.3"
+  },
+  "devDependencies": {
+    "@tsconfig/bun": "1.0.9",
+    "@types/bun": "1.4.3",
+    "typescript": "6.0.3"
+  }
+}
